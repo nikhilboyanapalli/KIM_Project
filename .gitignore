@@ -1,0 +1,38 @@
+# MIT xv6 build artifacts
+xv6/*.o
+xv6/*.d
+xv6/*.asm
+xv6/*.sym
+xv6/vectors.S
+xv6/bootblock
+xv6/kernel
+xv6/kernelmemfs
+xv6/xv6.img
+xv6/fs.img
+xv6/initcode
+xv6/initcode.out
+xv6/_*
+!xv6/_.txt
+
+# Python & GUI bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
